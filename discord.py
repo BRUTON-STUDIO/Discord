@@ -1,1 +1,5 @@
-https://discord.gg/cTk8s3tGb
+https://discord.gg/yqAh6A39G
+
+
+--🪽--
+-- 2k﹉
